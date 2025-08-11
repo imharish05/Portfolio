@@ -1,0 +1,1703 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand+Pre:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+VIC+WA+NT+Hand+Pre:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+:root {
+    --font: "Edu VIC WA NT Hand Pre", cursive;
+    --varfont: "Ubuntu", sans-serif;
+}
+
+
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+.portfolioGlobal {
+    width: 100%;
+}
+
+/* ANIMATIONS */
+
+.circles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.circles li {
+    position: absolute;
+    display: block;
+    list-style: none;
+    width: 20px;
+    height: 20px;
+    animation: animate 25s linear infinite;
+    bottom: -150px;
+    border-radius: 50%;
+    transition: 2s ease;
+    border: 3px solid snow;
+    /* background-color: transparent;
+    background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%); */
+}
+
+.circles li:nth-child(1) {
+    left: 25%;
+    width: 80px;
+    height: 80px;
+    animation-delay: 0s;
+}
+
+.circles li:nth-child(2) {
+    left: 10%;
+    width: 20px;
+    height: 20px;
+    animation-delay: 2s;
+    animation-duration: 12s;
+}
+
+.circles li:nth-child(3) {
+    left: 70%;
+    width: 20px;
+    height: 20px;
+    animation-delay: 4s;
+}
+
+.circles li:nth-child(4) {
+    left: 40%;
+    width: 60px;
+    height: 60px;
+    animation-delay: 0s;
+    animation-duration: 18s;
+}
+
+.circles li:nth-child(5) {
+    left: 65%;
+    width: 20px;
+    height: 20px;
+    animation-delay: 0s;
+}
+
+.circles li:nth-child(6) {
+    left: 75%;
+    width: 110px;
+    height: 110px;
+    animation-delay: 3s;
+}
+
+.circles li:nth-child(7) {
+    left: 35%;
+    width: 150px;
+    height: 150px;
+    animation-delay: 7s;
+}
+
+.circles li:nth-child(8) {
+    left: 50%;
+    width: 25px;
+    height: 25px;
+    animation-delay: 15s;
+    animation-duration: 45s;
+}
+
+.circles li:nth-child(9) {
+    left: 20%;
+    width: 15px;
+    height: 15px;
+    animation-delay: 2s;
+    animation-duration: 35s;
+}
+
+.circles li:nth-child(10) {
+    left: 85%;
+    width: 150px;
+    height: 150px;
+    animation-delay: 0s;
+    animation-duration: 11s;
+}
+
+
+
+/* HEADER */
+
+header {
+    width: 100%;
+    height: 90px;
+    /* border: 2px solid red; */
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    background-color: rgb(0, 0, 0);
+    /* backdrop-filter: blur(5px); */
+}
+
+
+nav {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+}
+
+.nav-brand {
+    width: 20%;
+    font-family: var(--font);
+    font-size: 25px;
+    font-family: var(--varfont);
+    /* border: 2px solid red; */
+}
+
+.nav-brand img {
+    object-fit: contain;
+}
+
+.nav-list ul a::after,
+.nav-list ul a::before {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%); */
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease-in-out;
+    border-radius: 50%;
+}
+
+.nav-list ul a::before {
+    transform-origin: right;
+}
+
+.nav-list ul a.active::after,
+.nav-list ul a.active::before {
+    transform: scaleX(1);
+}
+
+.nav-list {
+    width: 55%;
+    height: 50%;
+    position: relative;
+    /* Add this */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #000;
+    /* background-color: rgb(255, 250, 250,0.2); */
+    /* box-shadow: 1px 1px 4px #FFB433; */
+    /* box-shadow: 2px 2px 10px -3px #FFB433; */
+    box-shadow: 2px 2px 10px -3px #ff7700;
+    ;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+
+
+.nav-list ul {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+}
+
+.nav-list ul a {
+    position: relative;
+    text-decoration: none;
+    color: white;
+    font-family: var(--varfont);
+
+}
+
+.nav-list ul a:hover {
+    /* color: transparent;
+    background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text; */
+    /* color: #FFB433; */
+    color: #ff7700;
+
+}
+
+
+
+/* NAVBAR 2 */
+
+.nav-menu {
+    display: none;
+}
+
+.nav-menu .nav-list2 {
+    width: 100%;
+    height: 300px;
+    position: absolute;
+    /* right: 10%; */
+    left: 0;
+    top: 100%;
+    transform: translateY(-20px);
+    transition: all 0.3s ease-in-out;
+    z-index: 999;
+    opacity: 0;
+    backdrop-filter: blur(50px);
+    background-color: rgb(0, 0, 0);
+    border: 2px solid;
+    /* border-image: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%); */
+    /* border-image: #FFB433; */
+    border-image: #ff7700;
+    border-image-slice: 1;
+}
+
+
+.nav-menu .nav-list2 ul {
+    height: 100%;
+    display: flex;
+    padding-left: 10px;
+    flex-direction: column;
+    justify-content: space-around;
+    list-style: none;
+    font-family: var(--varfont);
+}
+
+.nav-menu .nav-list2 ul a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav-menu .nav-list2 ul .brands1 {
+    width: 30%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.nav-menu i {
+    transition: 0.5s;
+    font-size: 25px;
+    /* color: #FFB433; */
+    color: #ff7700;
+    display: inline-block;
+    perspective: 1000px;
+}
+
+.nav-menu .fa-bars {
+    position: relative;
+    cursor: pointer;
+}
+
+.nav-menu .fa-x {
+    position: absolute;
+    display: none;
+    cursor: pointer;
+}
+.nav-menu .fa-x:hover {
+    transform: rotate(180deg);
+}
+
+
+/* FIRST PAGE */
+
+#Home {
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--varfont);
+}
+
+#Home .HomeContent {
+    width: 50%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    color: white;
+    padding-left: 10%;
+    animation: appear 8s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    transition: 2s ease;
+    transform: trasnform 5s ease;
+    perspective: 1000px;
+}
+
+#Home .HomeContent span {
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    color: transparent; */
+    /* color: #FFB433; */
+    color: #ff7700;
+    display: inline-block;
+}
+
+#Home .HomeContent #iElement {
+    display: inline-block;
+    animation: rotate 4s ease infinite;
+}
+
+#Home .HomeContent h2 {
+    font-size: 40px;
+}
+
+#Home .HomeContent .EditText {
+    position: relative;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+
+
+#Home .HomeContent .EditText::before {
+    content: "";
+    position: absolute;
+    left: 100%;
+    animation: words 9s steps(1) infinite;
+    opacity: 0;
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;*/
+    /* color: #FFB433; */
+    color: #ff7700;
+    font-weight: bold;
+    white-space: nowrap;
+    /* border: 2px solid red; */
+}
+
+/* BRANDS */
+
+#Home .HomeContent .brands2 {
+    width: 50%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#Home .HomeContent .brands2 i {
+    font-size: 25px;
+    color: #ff7700;
+    transition: color 0.5s ease;
+    /* color: #FFB433; */
+    /* color: transparent;
+    background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text; */
+}
+
+#Home .HomeContent .brands2 i:hover {
+    color: transparent;
+    background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+/* BUTTONS */
+#Home .HomeContent .downlaods {
+    width: 70%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+#Home .HomeContent .downlaods a {
+    width: max-content;
+    padding: 10px;
+    border-radius: 20px;
+    color: transparent;
+    color: white;
+    text-decoration: none;
+    /* box-shadow: -1px 5px 10px -3px rgba(180, 45, 253, 1); */
+    box-shadow: 1px 1px 10px -3px #FFB433;
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+
+
+#Home .HomeContent .downlaods a:hover {
+    box-shadow: -1px 3px 10px -3px rgba(180, 45, 253, 1);
+}
+
+
+/* PROFILE PHOTO */
+#Home .HomeElement {
+    width: 50%;
+    height: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#Home .HomeElement img {
+    width: 50%;
+    z-index: 1;
+}
+
+#About_me {
+    width: 100%;
+    height: 100vh;
+    /* border: 2px solid red; */
+    background-color: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--varfont);
+}
+
+#About_me .AboutHead {
+    padding: 15px;
+    color: white;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    font-family: var(--varfont);
+    color: #ff7700;
+    /* color: #FFB433; */
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent; */
+}
+
+#About_me .AboutContent {
+    width: 95%;
+    height: 100%;
+    /* border: 2px solid red; */
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#About_me .AboutContent .profile {
+    width: 40%;
+    height: 75%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#About_me .AboutContent .profile img {
+    width: 55%;
+    object-fit: contain;
+    /* border: 2px solid red; */
+}
+
+#About_me .AboutContent .details {
+    width: 55%;
+    height: 80%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+#About_me .AboutContent .details p {
+    color: white;
+    font-size: 20px
+}
+
+#About_me .AboutContent .details h2 {
+    font-family: var(--varfont);
+    color: #ff7700;
+    /* color: #FFB433; */
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent; */
+}
+
+
+#About_me .AboutContent .details .speciality {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: space-between;
+}
+
+#About_me .AboutContent .details .speciality .content {
+    width: 49%;
+    height: 100%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    transition: box-shadow 1s ease;
+}
+
+#About_me .AboutContent .details .speciality .content:hover {
+    /* box-shadow: -1px 5px 10px -3px rgba(180, 45, 253, 1); */
+    box-shadow: -1px 5px 10px -3px #ff7700;
+}
+
+#About_me .AboutContent .details .speciality .content i {
+    position: relative;
+    font-size: 60px;
+    background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+#About_me .AboutContent .details .speciality .content span {
+    position: relative;
+}
+
+#About_me .AboutContent .details .speciality .content .fa-code {
+    font-size: 15px;
+    position: absolute;
+    left: 37%;
+    top: 35%;
+    animation: rotate 4s ease infinite;
+}
+
+
+#About_me .AboutContent .details .speciality .content .interest {
+    width: 70%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #ff7700;
+    /* color: #FFB433; */
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent; */
+}
+
+#About_me .AboutContent .details .speciality .content .interest .interestPara {
+    font-size: 15px;
+    padding-top: 10px;
+}
+
+#About_me .AboutContent .speciality {
+    width: 100%;
+    color: white;
+    font-size: 20px
+}
+
+#Skills {
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    font-family: var(--varfont);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+#Skills .skillsHead {
+    font-family: var(--varfont);
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%;
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent; */
+    /* color: #FFB433; */
+    color: #ff7700;
+}
+
+#Skills .skillContent {
+    width: 100%;
+    height: 85%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+#Skills .skillContent i {
+    font-size: 50px;
+    background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    color: #ff7700;
+    /* color: #FFB433; */
+}
+
+#Skills .skillContent .frontend {
+    width: 45%;
+    height: 80%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+    box-shadow: -1px 5px 10px -3px #ff7700;
+    ;
+}
+
+#Skills .skillContent .frontend .Fhead,
+#Skills .skillContent .backend .Bhead {
+    text-align: center;
+    padding-top: 10px;
+    color: #ff7700;
+    /* color: #FFB433; */
+}
+
+#Skills .skillContent .frontend .html,
+#Skills .skillContent .frontend .css,
+#Skills .skillContent .frontend .js,
+#Skills .skillContent .frontend .bootstrap {
+    width: 100%;
+    height: 20%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#Skills .skillContent .frontend .html .htmlContent,
+#Skills .skillContent .frontend .css .cssContent,
+#Skills .skillContent .frontend .js .jsContent,
+#Skills .skillContent .frontend .bootstrap .bsContent {
+    /* border: 2px solid blue; */
+    width: 80%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+#Skills .skillContent .frontend .html .htmlContent h2,
+#Skills .skillContent .frontend .css .cssContent h2,
+#Skills .skillContent .frontend .js .jsContent h2,
+#Skills .skillContent .frontend .bootstrap .bsContent h2 {
+    /* color: #FFB433; */
+    color: #ff7700;
+}
+
+#Skills .skillContent .frontend .html .htmlContent .grade,
+#Skills .skillContent .frontend .css .cssContent .grade,
+#Skills .skillContent .frontend .js .jsContent .grade,
+#Skills .skillContent .frontend .bootstrap .bsContent .grade {
+    width: 100%;
+    height: 20%;
+    /* border: 2px solid red; */
+    border: 2px solid snow;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+#Skills .skillContent .frontend .html .htmlContent .grade .bar1 {
+    width: 90%;
+    height: 100%;
+    /* background-color: white; */
+    background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+}
+
+#Skills .skillContent .frontend .css .cssContent .grade .bar2 {
+    width: 80%;
+    height: 100%;
+    /* background-color: white; */
+    background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+}
+
+#Skills .skillContent .frontend .js .jsContent .grade .bar3 {
+    width: 80%;
+    height: 100%;
+    /* background-color: white; */
+    background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+}
+
+#Skills .skillContent .frontend .bootstrap .bsContent .grade .bar4 {
+    width: 40%;
+    height: 100%;
+    /* background-color: white; */
+    background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+}
+
+
+#Skills .skillContent .backend {
+    width: 45%;
+    height: 80%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: -1px 5px 10px -3px #ff7700;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+
+}
+
+
+/* EDUCATION */
+
+#Education {
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: var(--varfont);
+}
+
+/* Heading */
+#Education .EducationHead {
+    font-family: var(--varfont);
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    color: #FFB433;*/
+    color: #ff7700;
+}
+
+/* EducationContent */
+#Education .EducationContent {
+    width: 90%;
+    height: 70%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
+
+#Education .EducationContent .sslc {
+    width: 30%;
+    height: 90%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    box-shadow: -1px 5px 10px -3px rgb(244, 244, 244);
+}
+
+
+#Education .EducationContent .hsc {
+    width: 30%;
+    height: 90%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    box-shadow: -1px 5px 10px -3px rgb(244, 244, 244);
+}
+
+#Education .EducationContent .bsc {
+    width: 30%;
+    height: 90%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    /* box-shadow: -1px 5px 10px -3px rgba(180, 45, 253, 1); */
+    box-shadow: -1px 5px 10px -3px rgb(244, 244, 244);
+}
+
+#Education .EducationContent .sslc h2,
+#Education .EducationContent .hsc h2,
+#Education .EducationContent .bsc h2 {
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent; */
+    /* color: #FFB433; */
+    text-align: center;
+    color: #ff7700;
+}
+
+#Education .EducationContent .sslc h3,
+#Education .EducationContent .hsc h3,
+#Education .EducationContent .bsc h3 {
+    text-align: center;
+}
+
+#Education .EducationContent .sslc p,
+#Education .EducationContent .hsc p,
+#Education .EducationContent .bsc p {
+    padding-left: 10px;
+    text-align: center;
+}
+
+
+#Project {
+    width: 100%;
+    height: 100vh;
+    /* border: 2px solid red; */
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    font-family: var(--varfont);
+}
+
+#Project .ProjectHead {
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent; */
+    /* color: #FFB433; */
+    color: #ff7700;
+}
+
+#Project .projectContents {
+    width: 90%;
+    height: 90%;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#Project .projectContents .project1,
+#Project .projectContents .project2,
+#Project .projectContents .project3,
+#Project .projectContents .project4 {
+    width: 22%;
+    height: 75%;
+    /* border: 2px solid;
+    border-image: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    border-image-slice: 1; */
+    border: 2px solid snow;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%;
+    transition: box-shadow 1s ease;
+}
+
+#Project .projectContents .project1:hover,
+#Project .projectContents .project2:hover,
+#Project .projectContents .project3:hover,
+#Project .projectContents .project4:hover {
+    /* box-shadow: -1px 5px 10px -3px rgba(180, 45, 253, 1); */
+    box-shadow: -1px 5px 10px -3px #ff7700;
+}
+
+#Project .projectContents .project1,
+#Project .projectContents .project2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    text-align: center;
+}
+#Project .projectContents .project1 p,
+#Project .projectContents .project2 p{
+    padding: 10px;
+}
+
+#Project .projectContents .project1 button,
+#Project .projectContents .project2 button{
+       background-color: transparent;
+    width: max-content;
+    padding: 10px;
+    border-radius: 20px;
+    color: transparent;
+    color: white;
+    text-decoration: none;
+    border: none;
+    /* box-shadow: -1px 5px 10px -3px rgba(180, 45, 253, 1); */
+    /* box-shadow: -1px 5px 10px -3px #ff7700; */
+    box-shadow: 1px 1px 10px -3px #FFB433;
+}
+
+#Project .projectContents .project1 button a,
+#Project .projectContents .project2 button a{
+    text-decoration: none;
+    color: white;
+}
+
+#Project .projectContents .project1 button:hover,
+#Project .projectContents .project2 button:hover{
+    box-shadow: -1px 3px 10px -3px rgba(180, 45, 253, 1);
+}
+
+
+#Contact {
+    width: 100%;
+    height: 100vh;
+    /* border: 2px solid red; */
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    font-family: var(--varfont);
+}
+
+#Contact .ContactHead {
+    font-family: var(--varfont);
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent; */
+    /* color: #FFB433; */
+    color: #ff7700;
+}
+
+#Contact .ContactContent {
+    width: 95%;
+    height: 90%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#Contact .ContactContent .map {
+    width: 50%;
+    height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* border: 2px solid red; */
+}
+
+#Contact .ContactContent .map .mapFrame {
+    border: 2px solid red;
+    width: 80%;
+    height: 90%;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+#Contact .ContactContent .contactDetails {
+    width: 45%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* border: 2px solid red; */
+}
+
+#Contact .ContactContent .contactDetails .address {
+    width: 100%;
+    height: 35%;
+    /* border: 2px solid red; */
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#Contact .ContactContent .contactDetails .address i {
+    font-size: 30px;
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent; */
+    /* color: #FFB433; */
+    color: #ff7700;
+}
+
+#Contact .ContactContent .contactDetails .address .home,
+#Contact .ContactContent .contactDetails .address .call,
+#Contact .ContactContent .contactDetails .address .mail {
+    display: flex;
+    align-items: center;
+}
+
+#Contact .ContactContent .contactDetails .address .home p,
+#Contact .ContactContent .contactDetails .address .call p,
+#Contact .ContactContent .contactDetails .address .mail p {
+    padding-left: 15px;
+}
+
+#Contact .ContactContent .contactDetails .ping {
+    color: white;
+    width: 100%;
+    height: 55%;
+    /* border: 2px solid red; */
+    display: flex;
+    /* flex-wrap: nowrap; */
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#Contact .ContactContent .contactDetails .ping .inputs {
+    width: 100%;
+    height: 85%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    animation: appear 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%;
+}
+
+#Contact .ContactContent .contactDetails .ping .inputs #name {
+    padding-left: 5px;
+    width: 45%;
+    height: 20%;
+    /* border: 2px solid red; */
+    border-radius: 10px;
+}
+
+#Contact .ContactContent .contactDetails .ping .inputs #ping {
+    padding-left: 5px;
+    width: 45%;
+    height: 20%;
+    /* border: 2px solid red; */
+    border-radius: 10px;
+}
+
+#Contact .ContactContent .contactDetails .ping .inputs #message {
+    width: 100%;
+    height: 40%;
+    /* border: 2px solid red; */
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-left: 5px;
+}
+
+#Contact .ContactContent .contactDetails .ping span {
+    /* background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+    background-clip: text;
+    color: transparent;*/
+    /* color: #FFB433; */
+    display: inline-block;
+    color: #ff7700;
+    animation: rotate 4s ease infinite;
+}
+
+#Contact .ContactContent .contactDetails .ping .inputs button {
+    background-color: transparent;
+    width: max-content;
+    padding: 10px;
+    border-radius: 20px;
+    color: transparent;
+    color: white;
+    text-decoration: none;
+    border: none;
+    /* box-shadow: -1px 5px 10px -3px rgba(180, 45, 253, 1); */
+    /* box-shadow: -1px 5px 10px -3px #ff7700; */
+    box-shadow: 1px 1px 10px -3px #FFB433;
+}
+
+#Contact .ContactContent .contactDetails .ping .inputs button:hover {
+    box-shadow: -1px 3px 10px -3px rgba(180, 45, 253, 1);
+}
+
+
+/* Animations */
+
+
+
+@keyframes words {
+
+    0%,
+    33% {
+        content: "Frontend Developer";
+        opacity: 1;
+    }
+
+    34%,
+    66% {
+        content: "Backend Developer";
+        opacity: 1;
+    }
+
+    67%,
+    100% {
+        content: "Full Stack Developer";
+        opacity: 1;
+    }
+}
+
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+@keyframes animate {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+        border-radius: 0;
+    }
+
+    40% {
+        border-radius: 56% 44% 35% 65% / 58% 60% 40% 42%;
+    }
+
+    60% {
+        border-radius: 56% 44% 35% 65% / 34% 60% 40% 66%;
+    }
+
+    80% {
+        border-radius: 62% 38% 61% 39% / 57% 60% 40% 43%;
+    }
+
+    100% {
+        transform: translateY(-1000px) rotate(720deg);
+        opacity: 0;
+        border-radius: 50%;
+
+    }
+
+}
+
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(180deg);
+        background: linear-gradient(0deg, rgba(34, 50, 195, 1) 0%, rgba(180, 45, 253, 1) 98%);
+        background-clip: text;
+        color: transparent;
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes grade {
+    0% {
+        width: 0%;
+    }
+
+    100% {
+        width: 90%;
+    }
+}
+
+
+
+
+
+
+/* for ipad AIR */
+
+@media screen and (max-width:992px) {
+    nav {
+        justify-content: space-between;
+    }
+
+    .nav-brand {
+        width: 30%;
+        padding: 30px;
+    }
+
+    .nav-menu {
+        display: block;
+        width: 20%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+    .nav-menu .nav-list2 ul {
+        padding-left: 30px;
+    }
+
+    .nav-menu .nav-list2 ul .brands1 {
+        justify-content: space-between;
+    }
+
+    /* First Page */
+    #Home {
+        flex-direction: column;
+        /* align-items: center; */
+    }
+
+    #Home .HomeContent {
+        width: 80%;
+        height: 70%;
+        padding-left: 0;
+    }
+
+    #Home .HomeElement {
+        display: none;
+    }
+
+    /* About */
+    #About_me {
+        justify-content: space-around;
+    }
+
+    #About_me .AboutHead {
+        padding: 0px;
+    }
+
+    #About_me .AboutContent {
+        height: 90%;
+        justify-content: space-around;
+        flex-direction: column;
+    }
+
+    #About_me .AboutContent .profile {
+        /* border: 2px solid red; */
+        height: 35%;
+    }
+
+    #About_me .AboutContent .profile img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #About_me .AboutContent .details {
+        /* border: 2px solid red; */
+        width: 90%;
+        height: 60%;
+    }
+
+    /* #About_me .AboutContent .details p{
+        font-size: 13px;
+    }
+    #About_me .AboutContent .details h2 {
+        font-size: 15px;
+    }
+
+    #About_me .AboutContent .details .speciality .content {
+        width: 50%;
+    }
+
+    #About_me .AboutContent .details .speciality .content p {
+        font-size: 12px !important;
+    }
+    #About_me .AboutContent .details .speciality .content h4{
+       font-size: 15px;
+    }
+    #About_me .AboutContent .details .speciality .content i{
+        font-size: 45px;
+    }
+    #About_me .AboutContent .details .speciality .content .fa-code {
+        font-size: 12px;
+    } */
+
+    #Education {
+        height: 75vh;
+        justify-content: space-around;
+    }
+
+    #Education .EducationContent {
+        width: 98%;
+        height: 70% !important;
+        /* border: 2px solid red; */
+    }
+
+    #Education .EducationContent .sslc h2,
+    #Education .EducationContent .hsc h2,
+    #Education .EducationContent .bsc h2 {
+        font-size: 20px
+    }
+
+    #Education .EducationContent .sslc h3,
+    #Education .EducationContent .hsc h3,
+    #Education .EducationContent .bsc h3 {
+        font-size: 15px
+    }
+
+    #Education .EducationContent .sslc p,
+    #Education .EducationContent .hsc p,
+    #Education .EducationContent .bsc p {
+        font-size: 15px;
+    }
+
+
+    #Project .projectContents {
+        flex-direction: column;
+    }
+
+    #Project .projectContents .project1,
+    #Project .projectContents .project2,
+    #Project .projectContents .project3,
+    #Project .projectContents .project4 {
+        width: 80%;
+        height: 22%;
+    }
+
+    #Contact .ContactContent {
+        flex-direction: column;
+    }
+
+    #Contact .ContactContent .contactDetails {
+        width: 90%;
+        /* border: 2px solid red; */
+    }
+
+    #Contact .ContactContent .contactDetails .address .home {
+        padding-top: 10px;
+    }
+
+    #Contact .ContactContent .map .mapFrame {
+        width: 100%;
+        height: 90%;
+    }
+
+
+    #Skills .skillContent .frontend .html .htmlContent,
+    #Skills .skillContent .frontend .css .cssContent,
+    #Skills .skillContent .frontend .js .jsContent,
+    #Skills .skillContent .frontend .bootstrap .bsContent {
+        /* border: 2px solid red; */
+        height: 45%;
+        width: 75%;
+    }
+
+    #Skills .skillContent .frontend .html .htmlContent .grade,
+    #Skills .skillContent .frontend .css .cssContent .grade,
+    #Skills .skillContent .frontend .js .jsContent .grade,
+    #Skills .skillContent .frontend .bootstrap .bsContent .grade {
+        height: 15%;
+    }
+
+    #Skills .skillContent .frontend .html .htmlContent .grade,
+    #Skills .skillContent .frontend .css .cssContent .grade,
+    #Skills .skillContent .frontend .js .jsContent .grade,
+    #Skills .skillContent .frontend .bootstrap .bsContent .grade {
+        width: 95%;
+    }
+
+    /* EDUCATION */
+
+    #Education .EducationContent .sslc h2,
+    #Education .EducationContent .hsc h2,
+    #Education .EducationContent .bsc h2 {
+        font-size: 15px;
+    }
+
+    #Education .EducationContent .sslc h4,
+    #Education .EducationContent .hsc h4,
+    #Education .EducationContent .bsc h4 {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    #Education .EducationContent .sslc p,
+    #Education .EducationContent .hsc p,
+    #Education .EducationContent .bsc p {
+        font-size: 13px;
+    }
+
+    #Contact .ContactContent .map {
+        width: 100%;
+    }
+
+    #Contact .ContactContent .contactDetails .ping .inputs {
+        animation: appear 5s linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 10%;
+    }
+
+    #Contact .ContactContent .map .mapFrame {
+        width: 90%;
+    }
+}
+
+
+
+/* for ipad mini */
+@media screen and (max-width: 768px) {
+    #About_me .AboutContent .profile img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #About_me .AboutContent .profile img {
+        width: 100%;
+        object-fit: contain;
+    }
+
+    #Contact .ContactContent .map .mapFrame {
+        width: 90%;
+    }
+}
+
+
+
+
+
+/* for iphone SE */
+@media screen and (max-width: 576px) {
+    header {
+        width: 100%;
+        height: 60px;
+    }
+
+    .nav-brand {
+        width: 30%;
+        padding: 20px;
+        /* border: 2px solid red; */
+    }
+
+    .nav-brand img {
+        width: 100%;
+
+    }
+
+    .nav-menu i {
+        transition: 0.5s;
+        color: #FFB433;
+        font-size: 15px;
+    }
+
+    .nav-menu .nav-list2 {
+        top: 120%;
+        left: -3%;
+    }
+
+    #Home {
+        flex-direction: column-reverse;
+    }
+
+    #Home .HomeContent {
+        /* border: 2PX SOLID RED; */
+        display: flex;
+    }
+
+    #Home .HomeContent h2 {
+        font-size: 20px;
+    }
+
+    #Home .HomeContent P {
+        font-size: 15px;
+    }
+
+    #Home .HomeContent .brands2 i {
+        font-size: 10px;
+    }
+
+    #Home .HomeContent .downlaods a {
+        font-size: 10px;
+    }
+
+    #About_me .AboutContent .details p {
+        color: white;
+        font-size: 10px
+    }
+
+    #About_me .AboutContent .details .speciality .content {
+        /* border: 2px solid red; */
+        height: 70%;
+    }
+
+    #About_me .AboutContent .details .speciality .content i {
+        font-size: 20px;
+    }
+
+    #About_me .AboutContent .details .speciality .content .interest .interestPara {
+        font-size: 10px;
+    }
+
+    #About_me .AboutContent .details .speciality .content .interest {
+        justify-content: center;
+    }
+
+    #About_me .AboutContent .details .speciality .content .interest h4 {
+        font-size: 10px;
+        white-space: nowrap;
+    }
+
+    #About_me .AboutContent .details .speciality .content .fa-code {
+        font-size: 4px;
+    }
+
+    /* SKILLS */
+    #Skills .skillContent {
+        flex-direction: column;
+    }
+
+    #Skills .skillContent i {
+        font-size: 100px;
+    }
+
+
+    /* EDUCATION */
+
+    #Education .EducationContent {
+        width: 98%;
+        height: 90% !important;
+        flex-direction: column;
+        /* white-space: nowrap; */
+    }
+
+    #Education .EducationContent .sslc,
+    #Education .EducationContent .hsc,
+    #Education .EducationContent .bsc {
+        width: 100%;
+        height: 30%;
+    }
+
+    #Education .EducationContent .sslc h2,
+    #Education .EducationContent .hsc h2,
+    #Education .EducationContent .bsc h2 {
+        font-size: 15px;
+    }
+
+    #Education .EducationContent .sslc h4,
+    #Education .EducationContent .hsc h4,
+    #Education .EducationContent .bsc h4 {
+        font-size: 10px;
+    }
+
+    #Education .EducationContent .sslc p,
+    #Education .EducationContent .hsc p,
+    #Education .EducationContent .bsc p {
+        font-size: 10px;
+    }
+
+    #Contact .ContactContent .contactDetails .address i {
+        font-size: 15px;
+    }
+
+    #Contact .ContactContent .contactDetails .address .home p,
+    #Contact .ContactContent .contactDetails .address .call p,
+    #Contact .ContactContent .contactDetails .address .mail p {
+        font-size: 12px;
+    }
+
+    #Contact .ContactContent .contactDetails .ping h2 {
+        font-size: 15px;
+    }
+
+    #Contact .ContactContent .contactDetails .ping .inputs button {
+        height: 25%;
+        text-align: center;
+    }
+
+    #Skills .skillContent {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #Skills .skillContent .frontend {
+        width: 90%;
+        height: 48%;
+    }
+
+    #Skills .skillContent .backend {
+        width: 90%;
+        height: 48%;
+    }
+
+    #Skills .skillContent i {
+        font-size: 20px;
+    }
+
+    #Skills .skillContent .frontend .Fhead,
+    #Skills .skillContent .backend .Bhead {
+        text-align: center;
+        padding-top: 10px;
+        font-size: 20px;
+    }
+
+    #Skills .skillContent .frontend .html .htmlContent h2,
+    #Skills .skillContent .frontend .css .cssContent h2,
+    #Skills .skillContent .frontend .js .jsContent h2,
+    #Skills .skillContent .frontend .bootstrap .bsContent h2 {
+        font-size: 15px
+    }
+
+    #Education {
+        height: 100vh;
+    }
+
+    #Education .EducationContent .sslc,
+    #Education .EducationContent .hsc,
+    #Education .EducationContent .bsc {
+        width: 90%;
+    }
+
+
+    #Education .EducationContent .sslc h2,
+    #Education .EducationContent .hsc h2,
+    #Education .EducationContent .bsc h2 {
+        font-size: 15px;
+    }
+
+    #Education .EducationContent .sslc h3,
+    #Education .EducationContent .hsc h3,
+    #Education .EducationContent .bsc h3 {
+        font-size: 10px;
+    }
+
+    #Contact .ContactContent .map .mapFrame {
+        width: 90%;
+    }
+
+    #Skills .skillContent .frontend .html .htmlContent .grade,
+    #Skills .skillContent .frontend .css .cssContent .grade,
+    #Skills .skillContent .frontend .js .jsContent .grade,
+    #Skills .skillContent .frontend .bootstrap .bsContent .grade {
+        height: 30%;
+
+    }
+
+}
